@@ -1,0 +1,31 @@
+ruleName,prediction,ruleFamily,rationale,Source,developedBeforeFinalEvaluation
+ANOMALY_CONTROL_STREAM_FAILURE,ANOMALY,communication_failure,Explicit control-channel failure wording,BGL analysis / pre-final implementation,true
+ANOMALY_DATA_TLB_INTERRUPT,ANOMALY,hardware_interrupt,Explicit data TLB interrupt event,BGL analysis / pre-final implementation,true
+ANOMALY_DDR_MACHINE_CHECK_REGISTER,ANOMALY,machine_check,DDR machine-check event record,BGL analysis / pre-final implementation,true
+ANOMALY_EXACT_BGL_EVENT,ANOMALY,exact_event,Exact high-confidence failure event,BGL analysis / pre-final implementation,true
+ANOMALY_KERNEL_FAILURE,ANOMALY,kernel_failure,Explicit kernel termination or panic wording,BGL analysis / pre-final implementation,true
+ANOMALY_MACHINE_CHECK_INTERRUPT,ANOMALY,machine_check,Explicit machine-check interrupt event,BGL analysis / pre-final implementation,true
+ANOMALY_MAILBOX_SOCKET_CLOSED,ANOMALY,communication_failure,Mailbox service socket closed unexpectedly,BGL analysis / pre-final implementation,true
+ANOMALY_NODE_MAP_MEMORY_ALLOCATION,ANOMALY,node_map_failure,Node-map creation failed from memory exhaustion,BGL analysis / pre-final implementation,true
+ANOMALY_NODE_MAP_NO_CHILD_PROCESSES,ANOMALY,node_map_failure,Node-map creation failed with no child processes,BGL analysis / pre-final implementation,true
+ANOMALY_NON_ZERO_EXIT_CODE,ANOMALY,process_exit,Canonical non-zero exit status,BGL analysis / pre-final implementation,true
+ANOMALY_OPERATIONAL_FAILURE,ANOMALY,operational_failure,Explicit mount network or I/O failure,BGL analysis / pre-final implementation,true
+NORMAL_CORRECTED_ERROR,NORMAL,corrected_diagnostic,Record explicitly states correction or recovery,BGL analysis / pre-final implementation,true
+NORMAL_DATA_STORE_DIAGNOSTIC_ZERO,NORMAL,zero_status_diagnostic,Canonical zero-valued data-store diagnostic field,BGL analysis / pre-final implementation,true
+NORMAL_DIAGNOSTIC_CONTINUATION_FIELD,NORMAL,diagnostic_field,Standalone canonical diagnostic continuation field,BGL analysis / pre-final implementation,true
+NORMAL_EDRAM_PARITY_ADDRESS_CAPTURE_FIELD,NORMAL,machine_check_field,Standalone address-capture diagnostic field,BGL analysis / pre-final implementation,true
+NORMAL_EXACT_BGL_STATUS,NORMAL,exact_status,Exact pre-final routine or diagnostic status,BGL analysis / pre-final implementation,true
+NORMAL_I_CACHE_PARITY_DIAGNOSTIC_FIELD,NORMAL,machine_check_field,Standalone parity diagnostic field,BGL analysis / pre-final implementation,true
+NORMAL_IMPRECISE_MACHINE_CHECK_FIELD,NORMAL,machine_check_field,Standalone machine-check diagnostic field,BGL analysis / pre-final implementation,true
+NORMAL_MACHINE_CHECK_ENABLE_FIELD,NORMAL,machine_check_field,Standalone machine-check enable field,BGL analysis / pre-final implementation,true
+NORMAL_MACHINE_CHECK_I_FETCH_ZERO,NORMAL,zero_status_diagnostic,Canonical zero-valued instruction-fetch diagnostic,BGL analysis / pre-final implementation,true
+NORMAL_MACHINE_CHECK_STATUS_REGISTER,NORMAL,machine_check_field,Standalone machine-check status register field,BGL analysis / pre-final implementation,true
+NORMAL_NODE_MAP_BAD_FILE_DESCRIPTOR,NORMAL,user_environment,Pre-final user-environment node-map condition,BGL analysis / pre-final implementation,true
+NORMAL_NODE_MAP_BLOCK_DEVICE_REQUIRED,NORMAL,user_environment,Pre-final user-environment node-map condition,BGL analysis / pre-final implementation,true
+NORMAL_REGISTER_DUMP,NORMAL,diagnostic_field,Structured standalone register dump,BGL analysis / pre-final implementation,true
+NORMAL_RETRYING_MOUNT,NORMAL,retry_state,Mount failure explicitly states retrying,BGL analysis / pre-final implementation,true
+NORMAL_RTS_BAD_HEADER_DIAGNOSTIC,NORMAL,runtime_diagnostic,Pre-final runtime diagnostic status,BGL analysis / pre-final implementation,true
+NORMAL_RTS_LINK_TRAINING_DIAGNOSTIC,NORMAL,link_diagnostic,Pre-final link-training diagnostic status,BGL analysis / pre-final implementation,true
+NORMAL_USER_ENVIRONMENT_FAILURE,NORMAL,user_environment,User environment or executable availability condition,BGL analysis / pre-final implementation,true
+NORMAL_USER_PROGRAM_FAILURE,NORMAL,user_program,User-program condition under the frozen protocol,BGL analysis / pre-final implementation,true
+NORMAL_USER_PROGRAM_INTERRUPT_ZERO,NORMAL,zero_status_diagnostic,Canonical zero-valued user-program interrupt diagnostic,BGL analysis / pre-final implementation,true
