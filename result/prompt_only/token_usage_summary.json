@@ -1,0 +1,15 @@
+{
+  "directLlmCalls": 110399,
+  "callsWithTokenMetadata": 110399,
+  "missingTokenMetadataCount": 0,
+  "totalPromptTokens": 140697380,
+  "averagePromptTokens": 1274.444333734907,
+  "medianPromptTokens": 1259.0,
+  "p95PromptTokens": 1373.0,
+  "totalOutputTokens": 4356491,
+  "averageOutputTokens": 39.461326642451475,
+  "medianOutputTokens": 40.0,
+  "p95OutputTokens": 46.0,
+  "totalTokens": 145053871,
+  "averageTokensPerDirectLlmCall": 1313.9056603773586
+}

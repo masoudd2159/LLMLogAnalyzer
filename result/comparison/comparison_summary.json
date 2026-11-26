@@ -1,0 +1,336 @@
+{
+  "experimentBatchId": "a38d2f80-e425-4896-ba04-04e40528f500",
+  "hybridRunId": "1268f6d9-81f0-472a-977b-decac4554ec8",
+  "promptOnlyRunId": "d870243f-7d25-49aa-b9f3-b0a01de5346c",
+  "evaluationScope": "FULL_DATASET",
+  "officialThesisRun": true,
+  "fullDatasetLineCount": 4747963,
+  "hybridEvaluatedRecords": 4747963,
+  "promptOnlyEvaluatedRecords": 4747963,
+  "evaluationCoveragePercentage": 100.0,
+  "metrics": [
+    {
+      "metric": "total",
+      "hybrid": 4747963.0,
+      "promptOnly": 4747963.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": 0.0,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "validTotal",
+      "hybrid": 4747963.0,
+      "promptOnly": 4747963.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": 0.0,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "invalidTotal",
+      "hybrid": 0.0,
+      "promptOnly": 0.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": null,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "validResponseRate",
+      "hybrid": 1.0,
+      "promptOnly": 1.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.0
+    },
+    {
+      "metric": "invalidRate",
+      "hybrid": 0.0,
+      "promptOnly": 0.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.0
+    },
+    {
+      "metric": "accuracy",
+      "hybrid": 0.9876641835667211,
+      "promptOnly": 0.9793842117135285,
+      "absoluteDelta": 0.008279971853192625,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.8279971853192625
+    },
+    {
+      "metric": "precision",
+      "hybrid": 0.8606583891114484,
+      "promptOnly": 0.780700044584546,
+      "absoluteDelta": 0.07995834452690243,
+      "relativeDifference": null,
+      "percentagePointDelta": 7.995834452690243
+    },
+    {
+      "metric": "recall",
+      "hybrid": 0.9926246914997418,
+      "promptOnly": 1.0,
+      "absoluteDelta": -0.007375308500258249,
+      "relativeDifference": null,
+      "percentagePointDelta": -0.7375308500258249
+    },
+    {
+      "metric": "f1",
+      "hybrid": 0.9219430932231626,
+      "promptOnly": 0.8768462122060435,
+      "absoluteDelta": 0.04509688101711906,
+      "relativeDifference": null,
+      "percentagePointDelta": 4.509688101711906
+    },
+    {
+      "metric": "specificity",
+      "hybrid": 0.9872712895070194,
+      "promptOnly": 0.9777513505502781,
+      "absoluteDelta": 0.009519938956741303,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.9519938956741303
+    },
+    {
+      "metric": "falsePositiveRate",
+      "hybrid": 0.012728710492980685,
+      "promptOnly": 0.022248649449721936,
+      "absoluteDelta": -0.00951993895674125,
+      "relativeDifference": null,
+      "percentagePointDelta": -0.9519938956741251
+    },
+    {
+      "metric": "falseNegativeRate",
+      "hybrid": 0.007375308500258279,
+      "promptOnly": 0.0,
+      "absoluteDelta": 0.007375308500258279,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.7375308500258279
+    },
+    {
+      "metric": "balancedAccuracy",
+      "hybrid": 0.9899479905033806,
+      "promptOnly": 0.9888756752751391,
+      "absoluteDelta": 0.0010723152282414716,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.10723152282414716
+    },
+    {
+      "metric": "MCC",
+      "hybrid": 0.91802845617965,
+      "promptOnly": 0.8736878864715947,
+      "absoluteDelta": 0.04434056970805533,
+      "relativeDifference": null,
+      "percentagePointDelta": 4.434056970805534
+    },
+    {
+      "metric": "TP",
+      "hybrid": 345890.0,
+      "promptOnly": 348460.0,
+      "absoluteDelta": -2570.0,
+      "relativeDifference": -0.007375308500258279,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "TN",
+      "hybrid": 4343503.0,
+      "promptOnly": 4301620.0,
+      "absoluteDelta": 41883.0,
+      "relativeDifference": 0.009736564364123283,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "FP",
+      "hybrid": 56000.0,
+      "promptOnly": 97883.0,
+      "absoluteDelta": -41883.0,
+      "relativeDifference": -0.42788839737237316,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "FN",
+      "hybrid": 2570.0,
+      "promptOnly": 0.0,
+      "absoluteDelta": 2570.0,
+      "relativeDifference": null,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "directAccuracy",
+      "hybrid": 0.9398545276678231,
+      "promptOnly": 0.9909781791501735,
+      "absoluteDelta": -0.05112365148235043,
+      "relativeDifference": null,
+      "percentagePointDelta": -5.1123651482350425
+    },
+    {
+      "metric": "directPrecision",
+      "hybrid": 0.25583221175414983,
+      "promptOnly": 0.7573099415204678,
+      "absoluteDelta": -0.501477729766318,
+      "relativeDifference": null,
+      "percentagePointDelta": -50.1477729766318
+    },
+    {
+      "metric": "directRecall",
+      "hybrid": 0.9978127734033246,
+      "promptOnly": 1.0,
+      "absoluteDelta": -0.0021872265966753623,
+      "relativeDifference": null,
+      "percentagePointDelta": -0.21872265966753623
+    },
+    {
+      "metric": "directF1",
+      "hybrid": 0.4072487055882878,
+      "promptOnly": 0.8618968386023295,
+      "absoluteDelta": -0.45464813301404167,
+      "relativeDifference": null,
+      "percentagePointDelta": -45.46481330140416
+    },
+    {
+      "metric": "directLlmCalls",
+      "hybrid": 105392.0,
+      "promptOnly": 110399.0,
+      "absoluteDelta": -5007.0,
+      "relativeDifference": -0.04535367168180871,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "cacheHitCount",
+      "hybrid": 4637564.0,
+      "promptOnly": 4637564.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": 0.0,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "cacheHitRate",
+      "hybrid": 0.9767481338839414,
+      "promptOnly": 0.9767481338839414,
+      "absoluteDelta": 0.0,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.0
+    },
+    {
+      "metric": "noDirectLlmCount",
+      "hybrid": 4642571.0,
+      "promptOnly": 4637564.0,
+      "absoluteDelta": 5007.0,
+      "relativeDifference": 0.001079661649952432,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "noDirectLlmRate",
+      "hybrid": 0.9778026913857585,
+      "promptOnly": 0.9767481338839414,
+      "absoluteDelta": 0.0010545575018170439,
+      "relativeDifference": null,
+      "percentagePointDelta": 0.10545575018170439
+    },
+    {
+      "metric": "templateCacheSize",
+      "hybrid": 46615.0,
+      "promptOnly": 46632.0,
+      "absoluteDelta": -17.0,
+      "relativeDifference": -0.0003645565277062961,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "observedTemplateCount",
+      "hybrid": 46634.0,
+      "promptOnly": 46634.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": 0.0,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "templateLabelConflictCount",
+      "hybrid": 0.0,
+      "promptOnly": 0.0,
+      "absoluteDelta": 0.0,
+      "relativeDifference": null,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "averageResponseTimePerRecord",
+      "hybrid": 7.865067398376946,
+      "promptOnly": 8.238723771381286,
+      "absoluteDelta": -0.37365637300433985,
+      "relativeDifference": -0.045353671681808726,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "averageDirectLlmResponseTime",
+      "hybrid": 354.32527136784574,
+      "promptOnly": 354.32527136784574,
+      "absoluteDelta": 0.0,
+      "relativeDifference": 0.0,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "p50DirectLlmLatency",
+      "hybrid": 340.0,
+      "promptOnly": 345.0,
+      "absoluteDelta": -5.0,
+      "relativeDifference": -0.014492753623188406,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "p95DirectLlmLatency",
+      "hybrid": 469.0,
+      "promptOnly": 402.0,
+      "absoluteDelta": 67.0,
+      "relativeDifference": 0.16666666666666666,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "p99DirectLlmLatency",
+      "hybrid": 510.0,
+      "promptOnly": 429.0,
+      "absoluteDelta": 81.0,
+      "relativeDifference": 0.1888111888111888,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "processingDurationMs",
+      "hybrid": 37819040.0,
+      "promptOnly": 39615760.0,
+      "absoluteDelta": -1796720.0,
+      "relativeDifference": -0.04535366732835619,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "throughputLinesPerSecond",
+      "hybrid": 125.54424966894982,
+      "promptOnly": 119.85035753447617,
+      "absoluteDelta": 5.693892134473643,
+      "relativeDifference": 0.04750834500294033,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "totalPromptTokens",
+      "hybrid": 134316237.0,
+      "promptOnly": 140697380.0,
+      "absoluteDelta": -6381143.0,
+      "relativeDifference": -0.045353673252479895,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "totalOutputTokens",
+      "hybrid": 4158908.0,
+      "promptOnly": 4356491.0,
+      "absoluteDelta": -197583.0,
+      "relativeDifference": -0.04535370324419355,
+      "percentagePointDelta": null
+    },
+    {
+      "metric": "totalTokens",
+      "hybrid": 138475145.0,
+      "promptOnly": 145053871.0,
+      "absoluteDelta": -6578726.0,
+      "relativeDifference": -0.045353674153239244,
+      "percentagePointDelta": null
+    }
+  ],
+  "llmCallReductionCount": 5007,
+  "llmCallReductionRate": 0.04535367168180871,
+  "errorReductionCount": 39313
+}
